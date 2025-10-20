@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto y Soporte - AgroConecta">
+    <title>Contacto y Soporte - AgroConecta</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8f5e9 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            font-size: 42px;
+            color: #4CAF50;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            color: #2c5f2d;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 18px;
+        }
+        
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .contact-card {
+            background: linear-gradient(135deg, #f0f8f0 0%, #ffffff 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #4CAF50;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.2);
+        }
+        
+        .contact-card-icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        
+        .contact-card h3 {
+            color: #2c5f2d;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .contact-card p {
+            color: #555;
+            font-size: 16px;
+            word-break: break-word;
+        }
+        
+        .contact-card a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+        
+        .info-section {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+        
+        .info-section h2 {
+            color: #2c5f2d;
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        
+        .info-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .info-section li {
+            padding: 12px 0;
+            border-bottom: 1px solid #e0e0e0;
+            color: #555;
+        }
+        
+        .info-section li:last-child {
+            border-bottom: none;
+        }
+        
+        .info-section li strong {
+            color: #2c5f2d;
+            display: inline-block;
+            width: 180px;
+        }
+        
+        .response-time {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .response-time h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .response-time p {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        
+        .support-hours {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+        
+        .support-hours h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .support-hours p {
+            color: #856404;
+            margin: 5px 0;
+        }
+        
+        .faq-section {
+            margin-top: 40px;
+        }
+        
+        .faq-item {
+            background-color: #f9f9f9;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #4CAF50;
+        }
+        
+        .faq-item h4 {
+            color: #2c5f2d;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .faq-item p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+            text-align: center;
+        }
+        
+        .footer-links {
+            margin: 20px 0;
+        }
+        
+        .footer-links a {
+            color: #4CAF50;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 26px;
+            }
+            
+            .logo {
+                font-size: 34px;
+            }
+            
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
+            
+            .info-section li strong {
+                display: block;
+                width: 100%;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🌾 AgroConecta</div>
+            <h1>Contacto y Soporte</h1>
+            <p class="subtitle">Estamos aquí para ayudarte</p>
+        </div>
+
+        <div class="response-time">
+            <h3>⚡ Tiempo de Respuesta</h3>
+            <p>Respondemos todas las consultas en un plazo máximo de 24-48 horas hábiles</p>
+        </div>
+
+        <div class="contact-methods">
+            <div class="contact-card">
+                <div class="contact-card-icon">📧</div>
+                <h3>Correo Electrónico</h3>
+                <p><a href="mailto:soporte@agroconecta.com">soporte@agroconecta.com</a></p>
+                <p style="margin-top: 10px; font-size: 14px; color: #777;">Para consultas generales, soporte técnico y reportes</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon">📱</div>
+                <h3>Teléfono / WhatsApp</h3>
+                <p><a href="tel:+593959072534">+593 95 907 2534</a></p>
+                <p style="margin-top: 10px; font-size: 14px; color: #777;">Atención vía llamada o WhatsApp</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon">📍</div>
+                <h3>Oficina</h3>
+                <p>461 Gil R. Dávalos<br>Quito, Ecuador</p>
+                <p style="margin-top: 10px; font-size: 14px; color: #777;">Visítanos previa cita</p>
+            </div>
+        </div>
+
+        <div class="support-hours">
+            <h3>🕐 Horario de Atención</h3>
+            <p><strong>Lunes a Viernes:</strong> 8:00 AM - 6:00 PM (Hora Ecuador)</p>
+            <p><strong>Sábados:</strong> 9:00 AM - 1:00 PM</p>
+            <p><strong>Domingos:</strong> Cerrado</p>
+            <p style="margin-top: 10px; font-size: 14px;">* Correos electrónicos son respondidos en horario laboral</p>
+        </div>
+
+        <div class="info-section">
+            <h2>📋 Información de la Empresa</h2>
+            <ul>
+                <li><strong>Nombre:</strong> AgroConecta</li>
+                <li><strong>País:</strong> Ecuador</li>
+                <li><strong>Ciudad:</strong> Quito</li>
+                <li><strong>Email:</strong> soporte@agroconecta.com</li>
+                <li><strong>Teléfono:</strong> +593 95 907 2534</li>
+                <li><strong>Dirección:</strong> 461 Gil R. Dávalos, Quito, Ecuador</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>❓ ¿Cómo podemos ayudarte?</h2>
+            <ul>
+                <li>✅ Soporte técnico de la aplicación</li>
+                <li>✅ Problemas con tu cuenta</li>
+                <li>✅ Consultas sobre funcionalidades</li>
+                <li>✅ Reportar errores o bugs</li>
+                <li>✅ Sugerencias y mejoras</li>
+                <li>✅ Consultas sobre políticas de privacidad</li>
+                <li>✅ Problemas con la inteligencia artificial</li>
+                <li>✅ Eliminar tu cuenta</li>
+            </ul>
+        </div>
+
+        <div class="faq-section">
+            <h2 style="color: #2c5f2d; margin-bottom: 25px;">💬 Preguntas Frecuentes</h2>
+            
+            <div class="faq-item">
+                <h4>¿Cómo puedo reportar un problema con la app?</h4>
+                <p>Puedes enviarnos un correo a soporte@agroconecta.com describiendo el problema en detalle, incluyendo capturas de pantalla si es posible.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>¿Cómo elimino mi cuenta?</h4>
+                <p>Puedes eliminar tu cuenta directamente desde la aplicación en la sección de configuración de tu perfil, o contactarnos para asistencia.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>¿AgroConecta cobra comisiones por las ventas?</h4>
+                <p>No, AgroConecta solo facilita el contacto entre agricultores y compradores. No cobramos comisiones ni participamos en las transacciones.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>¿Qué hago si tengo un problema con otro usuario?</h4>
+                <p>Contáctanos inmediatamente a soporte@agroconecta.com con los detalles del problema y tomaremos las medidas necesarias.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>¿Cómo funciona la inteligencia artificial de segmentación?</h4>
+                <p>La IA analiza las imágenes de cultivos que subes y te ayuda a clasificar y presentar mejor tus productos. Para más información, consulta nuestros términos y condiciones.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-links">
+                <a href="index.html">Términos y Condiciones</a>
+                <a href="index.html#C.6">Política de Privacidad</a>
+            </div>
+            <p>© 2025 AgroConecta - Todos los derechos reservados</p>
+            <p style="margin-top: 10px;">Conectando agricultores con compradores en Ecuador 🇪🇨</p>
+        </div>
+    </div>
+</body>
+</html>
